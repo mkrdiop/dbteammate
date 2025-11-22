@@ -1,0 +1,5 @@
+{
+  "name": "dbTeammate Console",
+  "description": "Admin console for the dbTeammate Zero-Trust Reverse Proxy. Manage agents, execute remote SQL queries, and generate agent deployment scripts.",
+  "requestFramePermissions": []
+}
